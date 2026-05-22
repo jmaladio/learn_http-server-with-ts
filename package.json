@@ -1,0 +1,32 @@
+{
+  "name": "learn_http-server-with-ts",
+  "version": "1.0.0",
+  "description": "A web API with Node and TS that ticks all the boxes",
+  "main": "index.js",
+  "types": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx tsc && node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jmaladio/learn_http-server-with-ts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jmaladio/learn_http-server-with-ts/issues"
+  },
+  "homepage": "https://github.com/jmaladio/learn_http-server-with-ts#readme",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.9.1",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
